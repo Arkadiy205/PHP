@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 // ЗАДАНИЕ 1
 $now = time();
-$birthday = strtotime('2005-07-05'); // Ваш день рождения
+$birthday = strtotime('2005-02-12'); // Ваш день рождения
 
 // Исправлен порядок: сначала getdate(), потом извлечение часа
 $dateInfo = getdate($now);
