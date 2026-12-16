@@ -49,7 +49,7 @@ echo "<p>Сегодня {$day} {$months[$month]} {$year} года, {$dayOfWeek} 
 
 // Расчёт времени до дня рождения
 $nowDate = new DateTime();
-$birthThisYear = new DateTime("{$nowDate->format('Y')}-07-05"); // подставьте ваш ММ-ДД
+$birthThisYear = new DateTime("{$nowDate->format('Y')}-02-12"); // подставьте ваш ММ-ДД
 
 if ($birthThisYear < $nowDate) {
     $birthThisYear->modify('+1 year');
