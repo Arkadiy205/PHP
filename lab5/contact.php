@@ -22,7 +22,7 @@
             $subject = htmlspecialchars(trim($_POST['subject']));
             $body = htmlspecialchars(trim($_POST['body']));
 
-            $to = 'Efremov573@yandex.ru';
+            $to = 'massarkasa@yandex.ru';
 
             $headers = "From: admin@center.ogu\r\n"; 
             $headers .= "Reply-To: admin@center.ogu\r\n";
