@@ -17,10 +17,8 @@
 
     <?php
     if (!empty($_POST['date'])) {
-        // Создаём объект даты из выбранного значения
         $datetime = new DateTime($_POST['date']);
 
-        // 'N' — номер дня недели: 1 = понедельник ... 7 = воскресенье
         $day = (int) $datetime->format('N');
 
    echo match ($day) {
